@@ -1,0 +1,33 @@
+{
+  "google_rating": "4.6/5",
+  "total_reviews": "32+",
+  "source": "Restaurant Guru, Yelp, TripAdvisor",
+  "reviews": [
+    {
+      "author": "Local Visitor",
+      "rating": 5,
+      "text": "Small, nice café with friendly service and a family atmosphere. The red lentil soup is excellent and the coffee is always fresh.",
+      "date": "2024"
+    },
+    {
+      "author": "Berlin Resident",
+      "rating": 5,
+      "text": "Great place in Weißensee! Quality food, excellent coffee, and the homemade cakes are delicious. Perfect for breakfast or a relaxed afternoon.",
+      "date": "2024"
+    },
+    {
+      "author": "Coffee Enthusiast",
+      "rating": 4,
+      "text": "Cozy atmosphere with good cappuccino and latte. The focaccia and sandwiches are fresh. A hidden gem in the neighborhood.",
+      "date": "2024"
+    }
+  ],
+  "highlights": [
+    "Established in 2008",
+    "Family-friendly atmosphere",
+    "Fresh, quality ingredients",
+    "Excellent coffee selection",
+    "Homemade soups and cakes",
+    "Vegan options available"
+  ]
+}

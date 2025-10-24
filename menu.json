@@ -1,0 +1,48 @@
+{
+  "cafe_name": "Café & Bistro happa-happa",
+  "categories": {
+    "coffee_drinks": {
+      "title": "Kaffee & Getränke",
+      "items": [
+        {"name": "Cappuccino", "description": "Klassischer italienischer Cappuccino"},
+        {"name": "Latte Macchiato", "description": "Milchkaffee mit feinem Schaum"},
+        {"name": "Espresso", "description": "Kräftiger italienischer Espresso"},
+        {"name": "Filterkaffee", "description": "Frisch gebrühter Kaffee"},
+        {"name": "Tee-Auswahl", "description": "Große Auswahl an Teesorten"}
+      ]
+    },
+    "breakfast": {
+      "title": "Frühstück",
+      "items": [
+        {"name": "Croissants", "description": "Frische, buttrige Croissants"},
+        {"name": "Berliner", "description": "Hausgemachte Berliner"},
+        {"name": "Focaccia", "description": "Italienisches Fladenbrot mit verschiedenen Belägen"},
+        {"name": "Käsekuchen", "description": "Cremiger Cheesecake"}
+      ]
+    },
+    "lunch": {
+      "title": "Mittagessen",
+      "items": [
+        {"name": "Rote Linsensuppe", "description": "Hausgemachte, würzige Suppe"},
+        {"name": "Pasta", "description": "Verschiedene Pasta-Gerichte"},
+        {"name": "Sandwiches", "description": "Frische Sandwiches mit saisonalen Zutaten"},
+        {"name": "Tagessuppe", "description": "Wechselnde hausgemachte Suppen"}
+      ]
+    },
+    "cakes": {
+      "title": "Kuchen & Süßes",
+      "items": [
+        {"name": "Hausgemachte Kuchen", "description": "Täglich frische Kuchenauswahl"},
+        {"name": "Cheesecake", "description": "Cremiger Käsekuchen"},
+        {"name": "Saisonale Spezialitäten", "description": "Wechselnde süße Köstlichkeiten"}
+      ]
+    }
+  },
+  "features": [
+    "Vegane Optionen verfügbar",
+    "Frische, regionale Zutaten",
+    "Hausgemachte Speisen",
+    "Für Laptop-Arbeit geeignet",
+    "Dachterrasse"
+  ]
+}
